@@ -1,25 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Adarsh Pandey — Software Engineer · Machine Learning</title>
-  <desc id="desc">From first principles to useful software. Diffusion models, LLMs, and mixture of experts.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Adarsh Pandey — AI Systems Engineer &amp; Full-Stack Architect</title>
+  <desc id="desc">Building intelligent systems, generative models from first principles, and modern full-stack software. apfine.com</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#172139"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity=".07"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="55%" stop-color="#0d111a" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <radialGradient id="glowEmerald" cx="80%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="18%" cy="12%" r="44%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="nodeStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.7" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="20" />
+    </clipPath>
   </defs>
-  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
-  <rect x="56" y="58" width="38" height="4" rx="2" fill="url(#accent)"/>
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="56" y="103" fill="#5eead4" font-size="15" letter-spacing="3">APFINE / BUILD · TRAIN · SHIP</text>
-    <text x="52" y="171" fill="#f8fafc" font-size="56" font-weight="700">Adarsh Pandey</text>
-    <text x="56" y="216" fill="#cbd5e1" font-size="24">Software Engineer · Machine Learning</text>
-    <text x="56" y="255" fill="#94a3b8" font-size="18">From first principles to useful software.</text>
-    <text x="56" y="314" fill="#a5b4fc" font-size="14" letter-spacing="1">DIFFUSION MODELS / LLMs / MIXTURE OF EXPERTS</text>
-  </g>
-  <g fill="none" stroke="#5eead4" stroke-opacity=".35" stroke-width="1.5">
-    <path d="M870 100 L960 150 L1060 100 M870 180 L960 150 L1060 180 M870 260 L960 150 L1060 260"/>
-    <circle cx="960" cy="150" r="28" fill="#152b38"/>
-    <circle cx="870" cy="100" r="10"/><circle cx="870" cy="180" r="10"/><circle cx="870" cy="260" r="10"/>
-    <rect x="1047" y="87" width="26" height="26" rx="6"/><rect x="1047" y="167" width="26" height="26" rx="6"/><rect x="1047" y="247" width="26" height="26" rx="6"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient & subtle lighting -->
+    <rect width="1200" height="340" fill="url(#bg)" />
+    <rect width="1200" height="340" fill="url(#grid)" />
+    <rect width="1200" height="340" fill="url(#glowEmerald)" />
+    <rect width="1200" height="340" fill="url(#glowIndigo)" />
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)" />
+
+    <!-- Subtle inner border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.5" fill="none" stroke="#27272a" stroke-opacity="0.9" stroke-width="1.5" />
+
+    <!-- Left content -->
+    <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <!-- Status eyebrow -->
+      <rect x="64" y="54" width="196" height="28" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1" />
+      <circle cx="80" cy="68" r="4" fill="#10b981" />
+      <circle cx="80" cy="68" r="7" fill="#10b981" fill-opacity="0.18" />
+      <text x="95" y="72.5" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">BUILD · TRAIN · SHIP</text>
+
+      <!-- Name -->
+      <text x="62" y="148" fill="#fafafa" font-size="60" font-weight="800" letter-spacing="-1.6">Adarsh Pandey</text>
+
+      <!-- Role subtitle -->
+      <text x="64" y="192" fill="#a1a1aa" font-size="22" font-weight="500" letter-spacing="-0.2">AI Systems Engineer</text>
+      <text x="278" y="192" fill="#52525b" font-size="22">·</text>
+      <text x="294" y="192" fill="#a1a1aa" font-size="22" font-weight="500" letter-spacing="-0.2">Full-Stack Architect</text>
+
+      <!-- Short positioning line -->
+      <text x="64" y="229" fill="#71717a" font-size="15.5">Generative models from first principles, reliable systems, and interactive software.</text>
+
+      <!-- Bottom pills -->
+      <rect x="64" y="264" width="136" height="32" rx="8" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.4" stroke-width="1" />
+      <text x="132" y="285" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">apfine.com ↗</text>
+
+      <rect x="212" y="264" width="108" height="32" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+      <text x="266" y="285" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">LLMs &amp; MoE</text>
+
+      <rect x="332" y="264" width="110" height="32" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+      <text x="387" y="285" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Diffusion</text>
+
+      <rect x="454" y="264" width="130" height="32" rx="8" fill="#18181b" stroke="#27272a" stroke-width="1" />
+      <text x="519" y="285" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Open Source</text>
+    </g>
+
+    <!-- Right geometric MoE / neural routing diagram -->
+    <g transform="translate(765, 28)">
+      <!-- Subtle orbital rings -->
+      <circle cx="205" cy="142" r="126" fill="none" stroke="#27272a" stroke-width="1" stroke-dasharray="4 6" />
+      <circle cx="205" cy="142" r="88" fill="none" stroke="#3f3f46" stroke-opacity="0.45" stroke-width="1" />
+
+      <!-- Input to Router connections -->
+      <path d="M 60 66 C 122 66, 134 142, 196 142" fill="none" stroke="url(#nodeStroke)" stroke-opacity="0.55" stroke-width="1.6" />
+      <path d="M 60 142 L 196 142" fill="none" stroke="#34d399" stroke-opacity="0.8" stroke-width="2" />
+      <path d="M 60 218 C 122 218, 134 142, 196 142" fill="none" stroke="url(#nodeStroke)" stroke-opacity="0.4" stroke-width="1.6" />
+
+      <!-- Router to Expert connections (sparse routing emphasis) -->
+      <path d="M 214 142 C 276 142, 284 56, 336 56" fill="none" stroke="#34d399" stroke-opacity="0.85" stroke-width="2.2" />
+      <path d="M 214 142 C 276 142, 284 114, 336 114" fill="none" stroke="#52525b" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 4" />
+      <path d="M 214 142 C 276 142, 284 172, 336 172" fill="none" stroke="#818cf8" stroke-opacity="0.8" stroke-width="2" />
+      <path d="M 214 142 C 276 142, 284 230, 336 230" fill="none" stroke="#52525b" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 4" />
+
+      <!-- Input nodes -->
+      <circle cx="60" cy="66" r="10" fill="#18181b" stroke="#52525b" stroke-width="1.5" />
+      <circle cx="60" cy="66" r="3" fill="#a1a1aa" />
+      <circle cx="60" cy="142" r="12" fill="#052e16" stroke="#34d399" stroke-width="1.8" />
+      <circle cx="60" cy="142" r="4" fill="#6ee7b7" />
+      <circle cx="60" cy="218" r="10" fill="#18181b" stroke="#52525b" stroke-width="1.5" />
+      <circle cx="60" cy="218" r="3" fill="#a1a1aa" />
+
+      <!-- Central Router node -->
+      <rect x="173" y="110" width="64" height="64" rx="16" fill="#111827" stroke="url(#accentLine)" stroke-width="2" />
+      <text x="205" y="139" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">GATE</text>
+      <text x="205" y="155" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">top-k</text>
+
+      <!-- Expert nodes -->
+      <rect x="336" y="38" width="52" height="36" rx="9" fill="#052e16" stroke="#34d399" stroke-width="1.6" />
+      <text x="362" y="60" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">E1</text>
+
+      <rect x="336" y="96" width="52" height="36" rx="9" fill="#18181b" stroke="#3f3f46" stroke-width="1.2" />
+      <text x="362" y="118" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">E2</text>
+
+      <rect x="336" y="154" width="52" height="36" rx="9" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.6" />
+      <text x="362" y="176" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">E3</text>
+
+      <rect x="336" y="212" width="52" height="36" rx="9" fill="#18181b" stroke="#3f3f46" stroke-width="1.2" />
+      <text x="362" y="234" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">E4</text>
+    </g>
   </g>
 </svg>
