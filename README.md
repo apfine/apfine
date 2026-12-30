@@ -152,8 +152,8 @@ Selected upstream pull requests across cloud emulation, LLM evaluation, agent fr
 <summary><strong>GitHub Activity</strong></summary>
 <br />
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=apfine&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=10b981&amp;icon_color=818cf8" alt="Adarsh's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apfine&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=10b981" alt="Most used languages on GitHub" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=apfine&amp;theme=transparent" alt="Adarsh's GitHub statistics" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=apfine&amp;theme=transparent" alt="Most used languages on GitHub" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=apfine&amp;theme=transparent&amp;hide_border=true&amp;ring=10b981&amp;fire=818cf8&amp;currStreakLabel=10b981" alt="Adarsh's contribution streak" />
