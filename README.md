@@ -148,9 +148,8 @@ Selected upstream pull requests across cloud emulation, LLM evaluation, agent fr
 
 ---
 
-<details>
-<summary><strong>GitHub Activity</strong></summary>
-<br />
+### GitHub Activity
+
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=apfine&amp;theme=transparent" alt="Adarsh's GitHub statistics" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=apfine&amp;theme=transparent" alt="Most used languages on GitHub" />
@@ -158,7 +157,6 @@ Selected upstream pull requests across cloud emulation, LLM evaluation, agent fr
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=apfine&amp;theme=transparent&amp;hide_border=true&amp;ring=10b981&amp;fire=818cf8&amp;currStreakLabel=10b981" alt="Adarsh's contribution streak" />
 </p>
-</details>
 
 ---
 
