@@ -1,10 +1,14 @@
-<p align="center">
-  <img src="./ap_banner.svg" alt="Adarsh Pandey — AI Systems Engineer &amp; Full-Stack Architect" width="100%" />
-</p>
-
 <div align="center">
 
-**Building intelligent systems, generative models from first principles, and modern full-stack software.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ap_banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./ap_banner_light.svg" />
+  <img src="./ap_banner.svg" alt="Adarsh Pandey — AI Systems Engineer &amp; Full-Stack Architect" width="100%" />
+</picture>
+
+<br />
+
+**AI Systems Engineer &amp; Full-Stack Architect** &nbsp;·&nbsp; Building generative models from first principles, reliable backend systems, and interactive 3D software.
 
 <br />
 
@@ -12,10 +16,10 @@
   <img src="https://img.shields.io/badge/Portfolio-Visit_Site-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://github.com/apfine?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repositories-GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 </a>
 <a href="https://github.com/pulls?q=is%3Apr+author%3Aapfine+archived%3Afalse">
-  <img src="https://img.shields.io/badge/Open_Source-PRs-18181b?style=for-the-badge&logo=git&logoColor=white" alt="Open Source PRs" />
+  <img src="https://img.shields.io/badge/Open_Source-PRs-6366f1?style=for-the-badge&logo=git&logoColor=white" alt="Open Source PRs" />
 </a>
 <a href="mailto:contact@apfine.com">
   <img src="https://img.shields.io/badge/Email-contact%40apfine.com-27272a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
@@ -25,50 +29,66 @@
 
 ---
 
-### Focus Areas
+### Engineering Focus
 
-| Pillar | What I Build &amp; Explore |
-| :--- | :--- |
-| **Generative AI from First Principles** | Diffusion models, LLMs, and Mixture of Experts — tokenization, attention, sparse routing, training objectives, and inference from scratch. |
-| **Applied AI &amp; Evaluation** | Semantic search &amp; RAG, structured LLM reasoning, benchmark evaluation pipelines, computer vision (CNNs / YOLO), and fast inference APIs. |
-| **Systems &amp; Cloud Tooling** | Upstream patches across Python, TypeScript, and Go — cloud emulators, agent-based simulation frameworks, and terminal developer tools. |
-| **Full-Stack &amp; Interactive 3D** | Production Next.js &amp; FastAPI products alongside real-time WebGL, Three.js, and GLSL simulations and visual experiments. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Generative AI from First Principles</strong><br />
+      <sub>Diffusion models, LLMs, and Mixture of Experts — tokenization, attention, sparse routing, training objectives, and inference from scratch.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Applied AI &amp; Evals</strong><br />
+      <sub>MCP tool servers, deterministic safety guardrails, benchmark evaluation pipelines, semantic search / RAG, and computer vision (CNNs / LightGBM).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Systems &amp; Cloud Tooling</strong><br />
+      <sub>Upstream contributions across Python, TypeScript, and Go — cloud emulators, LLM eval harnesses, agent simulation frameworks, and CLI tools.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Full-Stack &amp; Interactive 3D</strong><br />
+      <sub>Production Next.js, React, and FastAPI products alongside real-time WebGL, Three.js, and GLSL simulations.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Featured Work
+### Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01 / Twiggy Genie</h3>
       <p><strong>MCP-Native AI Food Ordering</strong></p>
-      <p>Eight typed MCP tools on Neon PostgreSQL with server-enforced diet &amp; allergen guardrails, SHA-256 quote binding, live SSE order tracking, and shared group carts (57/57 tests · 44/44 evals · 21/21 red-team).</p>
-      <p><code>TypeScript</code> · <code>Next.js</code> · <code>MCP</code> · <code>PostgreSQL</code> · <code>Express</code></p>
-      <p><a href="https://github.com/apfine/twiggy-gennie"><strong>View on GitHub ↗</strong></a></p>
+      <p>Eight typed MCP tools on Neon PostgreSQL with server-enforced dietary &amp; allergen guardrails, SHA-256 quote binding, live SSE tracking, and shared group carts (<code>57/57 tests</code> · <code>44/44 evals</code> · <code>21/21 red-team</code>).</p>
+      <p><sub><code>TypeScript</code> · <code>Next.js</code> · <code>MCP</code> · <code>PostgreSQL</code> · <code>Express</code></sub></p>
+      <p><a href="https://github.com/apfine/twiggy-gennie"><strong>View repository ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 / DUNES</h3>
-      <p><strong>Starbase Mars Simulator</strong></p>
-      <p>Procedurally generated Mars rover driving and orbital flight simulator featuring 0.38G physics, real-time telemetry HUD, atmospheric scattering, and Starship launch sequence.</p>
-      <p><code>Three.js</code> · <code>WebGL</code> · <code>Next.js</code> · <code>GLSL</code></p>
-      <p><a href="https://github.com/apfine/mars-game"><strong>View on GitHub ↗</strong></a></p>
+      <h3>02 / Swarm</h3>
+      <p><strong>Autonomous Minefield Mapping Simulation</strong></p>
+      <p>Mesa agent-based model for partial-observability minefield mapping featuring dynamic drone role handoff, checkpoint retreat, dead-end collapsing, and verified safe-path extraction.</p>
+      <p><sub><code>Python</code> · <code>Mesa</code> · <code>Multi-Agent Systems</code> · <code>Simulation</code></sub></p>
+      <p><a href="https://github.com/apfine/swarm"><strong>View repository ↗</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 / FOODIE</h3>
-      <p><strong>AI Crop Disease Classifier</strong></p>
-      <p>Computer vision system for precision agriculture using fine-tuned CNNs to classify crop infections via a REST API and Next.js frontend.</p>
-      <p><code>TypeScript</code> · <code>Python</code> · <code>TensorFlow</code> · <code>FastAPI</code> · <code>OpenCV</code></p>
-      <p><a href="https://github.com/apfine/FOODIE"><strong>View on GitHub ↗</strong></a></p>
+      <h3>03 / DUNES</h3>
+      <p><strong>Starbase Mars Simulator</strong></p>
+      <p>Procedural Mars rover driving and Starship orbital flight simulator featuring 0.38G physics, telemetry HUD, creative base building, and GLSL atmospheric rendering.</p>
+      <p><sub><code>Three.js</code> · <code>WebGL</code> · <code>Next.js</code> · <code>GLSL</code></sub></p>
+      <p><a href="https://github.com/apfine/mars-game"><strong>View repository ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 / Flexible Bento Grid</h3>
-      <p><strong>Responsive Interface System</strong></p>
-      <p>Modern Bento-style layout exploring responsive grid composition, CSS architecture, and micro-interactions.</p>
-      <p><code>TypeScript</code> · <code>Next.js</code> · <code>React</code> · <code>Tailwind CSS</code></p>
-      <p><a href="https://github.com/apfine/BentoGrid"><strong>View on GitHub ↗</strong></a></p>
+      <h3>04 / Autonomous Seed Sower</h3>
+      <p><strong>Precision Agriculture ML Pipeline</strong></p>
+      <p>End-to-end LightGBM pipeline for optimal planting depth classification and crop yield estimation, with training notebooks, evaluation matrices, and standalone inference.</p>
+      <p><sub><code>Python</code> · <code>LightGBM</code> · <code>Pandas</code> · <code>NumPy</code></sub></p>
+      <p><a href="https://github.com/apfine/Autonomous-Seed-Sowing-Machine"><strong>View repository ↗</strong></a></p>
     </td>
   </tr>
 </table>
@@ -76,10 +96,11 @@
 <p align="center">
   <sub>
     <strong>More on GitHub:</strong>
-    <a href="https://github.com/apfine/deep-ml">deep-ml</a> (ML from scratch) &nbsp;·&nbsp;
-    <a href="https://github.com/apfine/TensorTonic-Solutions">TensorTonic-Solutions</a> (DL &amp; tensor practice) &nbsp;·&nbsp;
-    <a href="https://github.com/apfine/Autonomous-Seed-Sowing-Machine">Autonomous-Seed-Sowing-Machine</a> (Agri-Robotics ML) &nbsp;·&nbsp;
-    <a href="https://github.com/apfine/cpplib">cpplib</a> (C++ utilities) &nbsp;·&nbsp;
+    <a href="https://github.com/apfine/FOODIE">FOODIE</a> ·
+    <a href="https://github.com/apfine/BentoGrid">BentoGrid</a> ·
+    <a href="https://github.com/apfine/deep-ml">deep-ml</a> ·
+    <a href="https://github.com/apfine/TensorTonic-Solutions">TensorTonic-Solutions</a> ·
+    <a href="https://github.com/apfine/cpplib">cpplib</a> ·
     <a href="https://github.com/apfine?tab=repositories">All repositories →</a>
   </sub>
 </p>
@@ -87,8 +108,6 @@
 ---
 
 ### Open Source Contributions
-
-Selected upstream pull requests across cloud emulation, LLM evaluation, agent frameworks, and developer tooling.
 
 | Repository | Pull Request | Status |
 | :--- | :--- | :---: |
@@ -101,50 +120,19 @@ Selected upstream pull requests across cloud emulation, LLM evaluation, agent fr
 | **`mesa/mesa-examples`** | [feat: Swarm Minefield Mapper with dynamic agent role handoff #365](https://github.com/mesa/mesa-examples/pull/365) | ![Open](https://img.shields.io/badge/Open-10b981?style=flat-square&logo=github&logoColor=white) |
 
 <p align="right">
-  <sub>
-    <a href="https://github.com/pulls?q=is%3Apr+author%3Aapfine+archived%3Afalse">All public PRs on GitHub →</a>
-  </sub>
+  <sub><a href="https://github.com/pulls?q=is%3Apr+author%3Aapfine+archived%3Afalse">All public PRs on GitHub →</a></sub>
 </p>
 
 ---
 
-### Tech Stack
+### Core Stack
 
-**AI &amp; ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=18181b)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Languages &amp; Systems**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Frontend &amp; 3D**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-**Infrastructure &amp; Data**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+| Layer | Technologies |
+| :--- | :--- |
+| **AI &amp; ML** | `PyTorch` · `TensorFlow` · `Hugging Face` · `LightGBM` · `scikit-learn` · `OpenCV` · `NumPy` · `Pandas` |
+| **Languages &amp; Systems** | `Python` · `TypeScript` · `Go` · `C++` · `FastAPI` · `Node.js` · `Express` · `MCP` |
+| **Frontend &amp; 3D** | `Next.js` · `React` · `Tailwind CSS` · `Three.js` · `WebGL` · `GLSL` · `Framer Motion` |
+| **Infra &amp; Data** | `PostgreSQL` · `Neon` · `MongoDB` · `Docker` · `AWS` · `Vercel` · `Git` |
 
 ---
 
