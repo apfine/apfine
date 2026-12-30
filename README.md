@@ -11,11 +11,11 @@
 <a href="https://apfine.com">
   <img src="https://img.shields.io/badge/Portfolio-apfine.com-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
-<a href="https://apfine.com/exp">
-  <img src="https://img.shields.io/badge/Experiments-Lab-6366f1?style=for-the-badge&logo=three.js&logoColor=white" alt="Experiments Lab" />
+<a href="https://github.com/apfine?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 </a>
-<a href="https://apfine.com/osc">
-  <img src="https://img.shields.io/badge/Open_Source-Timeline-18181b?style=for-the-badge&logo=github&logoColor=white" alt="Open Source" />
+<a href="https://github.com/pulls?q=is%3Apr+author%3Aapfine+archived%3Afalse">
+  <img src="https://img.shields.io/badge/Open_Source-PRs-18181b?style=for-the-badge&logo=git&logoColor=white" alt="Open Source PRs" />
 </a>
 <a href="mailto:contact@apfine.com">
   <img src="https://img.shields.io/badge/Email-contact%40apfine.com-27272a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" />
@@ -36,50 +36,51 @@
 
 ---
 
-### Featured Work &amp; Experiments
+### Featured Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 / R.E.B.I.R.T.H.</h3>
-      <p><strong>Interactive Astrophysics Simulation</strong></p>
-      <p>Persistent WebGL/Three.js stellar transfer simulation with packet-aware relativistic transport physics, light-delay shutdown commands, and Kardashev power budgets.</p>
-      <p><code>Three.js</code> · <code>WebGL</code> · <code>Next.js</code> · <code>GLSL</code> · <code>SI Physics</code></p>
-      <p><a href="https://apfine.com/exp/astrophysics/rebirth"><strong>Launch Simulation ↗</strong></a></p>
+      <h3>01 / Twiggy Genie</h3>
+      <p><strong>MCP-Native AI Food Ordering</strong></p>
+      <p>Eight typed MCP tools on Neon PostgreSQL with server-enforced diet &amp; allergen guardrails, SHA-256 quote binding, live SSE order tracking, and shared group carts (57/57 tests · 44/44 evals · 21/21 red-team).</p>
+      <p><code>TypeScript</code> · <code>Next.js</code> · <code>MCP</code> · <code>PostgreSQL</code> · <code>Express</code></p>
+      <p><a href="https://github.com/apfine/twiggy-gennie"><strong>View on GitHub ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 / DUNES</h3>
       <p><strong>Starbase Mars Simulator</strong></p>
       <p>Procedurally generated Mars rover driving and orbital flight simulator featuring 0.38G physics, real-time telemetry HUD, atmospheric scattering, and Starship launch sequence.</p>
-      <p><code>Three.js</code> · <code>WebGL</code> · <code>Next.js</code> · <code>GLSL Shaders</code></p>
-      <p><a href="https://playmars.vercel.app/"><strong>Explore DUNES ↗</strong></a></p>
+      <p><code>Three.js</code> · <code>WebGL</code> · <code>Next.js</code> · <code>GLSL</code></p>
+      <p><a href="https://github.com/apfine/mars-game"><strong>View on GitHub ↗</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 / CARRYEM</h3>
-      <p><strong>AI Career Platform</strong></p>
-      <p>AI-assisted resume generation, natural-language job search, and candidate-to-role matching powered by NLP embeddings and sentence transformers.</p>
-      <p><code>Next.js</code> · <code>FastAPI</code> · <code>Python</code> · <code>spaCy</code> · <code>Sentence-Transformers</code></p>
-      <p><a href="https://carryem.vercel.app/"><strong>Explore CARRYEM ↗</strong></a></p>
+      <h3>03 / FOODIE</h3>
+      <p><strong>AI Crop Disease Classifier</strong></p>
+      <p>Computer vision system for precision agriculture using fine-tuned CNNs to classify crop infections via a REST API and Next.js frontend.</p>
+      <p><code>TypeScript</code> · <code>Python</code> · <code>TensorFlow</code> · <code>FastAPI</code> · <code>OpenCV</code></p>
+      <p><a href="https://github.com/apfine/FOODIE"><strong>View on GitHub ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 / Astro Alliance</h3>
-      <p><strong>NIT Bhopal Astronomy Society</strong></p>
-      <p>Official web platform for the society with responsive celestial event schedules, interactive galleries, member workflows, and motion-driven interfaces.</p>
-      <p><code>Next.js</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code></p>
-      <p><a href="https://astroalliancenitb.in"><strong>Visit Astro Alliance ↗</strong></a></p>
+      <h3>04 / Flexible Bento Grid</h3>
+      <p><strong>Responsive Interface System</strong></p>
+      <p>Modern Bento-style layout exploring responsive grid composition, CSS architecture, and micro-interactions.</p>
+      <p><code>TypeScript</code> · <code>Next.js</code> · <code>React</code> · <code>Tailwind CSS</code></p>
+      <p><a href="https://github.com/apfine/BentoGrid"><strong>View on GitHub ↗</strong></a></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
   <sub>
-    <strong>More projects &amp; lab builds:</strong>
-    <a href="https://foodie60.vercel.app">FOODIE</a> (CNN Crop Classifier) &nbsp;·&nbsp;
-    <a href="https://sakhcredit.vercel.app">SAKH</a> (XGBoost Credit Risk) &nbsp;·&nbsp;
-    <a href="https://bentogrid1.vercel.app/">Bento Grid</a> (Responsive UI) &nbsp;·&nbsp;
-    <a href="https://apfine.com/exp">Experiments Lab</a>
+    <strong>More on GitHub:</strong>
+    <a href="https://github.com/apfine/deep-ml">deep-ml</a> (ML from scratch) &nbsp;·&nbsp;
+    <a href="https://github.com/apfine/TensorTonic-Solutions">TensorTonic-Solutions</a> (DL &amp; tensor practice) &nbsp;·&nbsp;
+    <a href="https://github.com/apfine/Autonomous-Seed-Sowing-Machine">Autonomous-Seed-Sowing-Machine</a> (Agri-Robotics ML) &nbsp;·&nbsp;
+    <a href="https://github.com/apfine/cpplib">cpplib</a> (C++ utilities) &nbsp;·&nbsp;
+    <a href="https://github.com/apfine?tab=repositories">All repositories →</a>
   </sub>
 </p>
 
@@ -101,8 +102,7 @@ Selected upstream pull requests across cloud emulation, LLM evaluation, agent fr
 
 <p align="right">
   <sub>
-    <a href="https://apfine.com/osc">Full timeline on apfine.com/osc →</a> &nbsp;·&nbsp;
-    <a href="https://github.com/pulls?q=is%3Apr+author%3Aapfine+archived%3Afalse">All public PRs →</a>
+    <a href="https://github.com/pulls?q=is%3Apr+author%3Aapfine+archived%3Afalse">All public PRs on GitHub →</a>
   </sub>
 </p>
 
@@ -165,8 +165,7 @@ Selected upstream pull requests across cloud emulation, LLM evaluation, agent fr
 <p align="center">
   <strong>Build useful things. Design with intent. Ship with depth.</strong><br />
   <br />
-  <a href="https://apfine.com">apfine.com</a> &nbsp;·&nbsp;
-  <a href="https://apfine.com/exp">Experiments</a> &nbsp;·&nbsp;
-  <a href="https://apfine.com/blogs">Blogs</a> &nbsp;·&nbsp;
+  <a href="https://apfine.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/apfine">GitHub</a> &nbsp;·&nbsp;
   <a href="mailto:contact@apfine.com">contact@apfine.com</a>
 </p>
